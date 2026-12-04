@@ -11,6 +11,12 @@
       "salt": "ngDclkvoICgC84zcII3AKg==",
       "hash": "+ubQV3FNRlpr5uAHULYQWI1E8Tza91lNw7pf7Inbj6I=",
       "iter": 200000
+    },
+    {
+      "name": "robertdergro\u00dfe",
+      "salt": "9ZMgjTXMWRAliYmqCdSGag==",
+      "hash": "7FE67LIEQ3Np2MrgV9MR6a6IbmFiFQBgd2yANdKkZ+U=",
+      "iter": 200000
     }
   ]
 }
