@@ -17,6 +17,12 @@
       "salt": "ngDclkvoICgC84zcII3AKg==",
       "hash": "+ubQV3FNRlpr5uAHULYQWI1E8Tza91lNw7pf7Inbj6I=",
       "iter": 200000
+    },
+    {
+      "name": "ro_bert",
+      "salt": "fT6NGZxYfRUK0mEPYSG7nA==",
+      "hash": "Fp0lt9Rcq5C3xbY19/XRXOxMDuu1QSiyIyRjm2/Wu2U=",
+      "iter": 200000
     }
   ]
 }
