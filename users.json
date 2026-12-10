@@ -35,6 +35,12 @@
       "salt": "fT6NGZxYfRUK0mEPYSG7nA==",
       "hash": "Fp0lt9Rcq5C3xbY19/XRXOxMDuu1QSiyIyRjm2/Wu2U=",
       "iter": 200000
+    },
+    {
+      "name": "vast\u00fc",
+      "salt": "UP5Et19dIneAl4UYXj0vCQ==",
+      "hash": "10DoLGmcWQBZrEQDSaMleOTnrV8baSBXMn2X0+gekvQ=",
+      "iter": 200000
     }
   ]
 }
