@@ -1,6 +1,12 @@
 {
   "users": [
     {
+      "name": "drado",
+      "salt": "vuaXRJBGxlBTzck8IkvyXg==",
+      "hash": "uEyes3HJbrjKJw0dZSS+LjQUWHZNt+ZZZwrBQxUNg4w=",
+      "iter": 200000
+    },
+    {
       "name": "gabriel",
       "salt": "4Km2UUV3usRFtlJEENylbA==",
       "hash": "MLlN4QhcXnNwHfKldhuQDvV28B2k2FAWJzXNx8anc2U=",
