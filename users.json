@@ -16,7 +16,8 @@
       "name": "ju_lia",
       "salt": "scaTE+6XxBW/c10pkJVTqQ==",
       "hash": "ikXYYva7mPI9YsHx8WYAGEdgBe2mCQ6O9YU/L+q7REY=",
-      "iter": 200000
+      "iter": 200000,
+      "paket": "P3"
     },
     {
       "name": "me_lina",
