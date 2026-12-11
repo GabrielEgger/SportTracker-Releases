@@ -35,7 +35,8 @@
       "name": "ro_bert",
       "salt": "fT6NGZxYfRUK0mEPYSG7nA==",
       "hash": "Fp0lt9Rcq5C3xbY19/XRXOxMDuu1QSiyIyRjm2/Wu2U=",
-      "iter": 200000
+      "iter": 200000,
+      "paket": "P3"
     },
     {
       "name": "vast\u00fc",
